@@ -1,0 +1,46 @@
+<beans xmlns="http://www.springframework.org/schema/beans"
+       xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance"
+       xsi:schemaLocation="
+       http://www.springframework.org/schema/beans
+       http://www.springframework.org/schema/beans/spring-beans.xsd">
+     <bean id="course" class="com.klu.constructordi.Course">
+     	<constructor-arg value="python3.0"/>
+     	<constructor-arg value="30"/>
+     </bean>
+     <bean id="student" class="com.klu.constructordi.Student">
+     		<constructor-arg value="33174"/>
+     		<constructor-arg value="B.Lokeswar Reddy"/>
+     		<constructor-arg value="147500"/>
+     		<constructor-arg value="true"/>
+     		<constructor-arg value="21"/>
+     		<constructor-arg value="9.0003"/>
+     		<constructor-arg>
+     			<array>
+     				<value>python</value>
+     				<value>JAVA</value>
+     				<value>c++</value>
+     			</array>
+     		</constructor-arg>
+     		<constructor-arg>
+     			<list>
+     				<value>PYTHON</value>
+     				<value>java</value>
+     				<value>Python</value>
+     			</list>
+     		</constructor-arg>
+     		<constructor-arg>
+     			<set>
+     				<value>PYthON</value>
+     				<value>JaVa</value>
+     				<value>c#</value>
+     			</set>
+     		</constructor-arg>
+     		<constructor-arg>
+     			<map>
+     				<entry key="python" value="123"/>
+     				<entry key="java" value="456"/>
+     			</map>
+     		</constructor-arg>
+     		<constructor-arg ref="course"/>
+     </bean>
+</beans>
